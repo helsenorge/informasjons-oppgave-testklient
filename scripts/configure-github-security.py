@@ -5,7 +5,7 @@ import json
 import subprocess
 import sys
 
-REPOSITORY = 'helgaarm/informasjons-oppgave-testklient'
+REPOSITORY = 'helsenorge/informasjons-oppgave-testklient'
 BASE = f'repos/{REPOSITORY}'
 CONTEXTS = ['Tests (Node 22)', 'Tests (Node 24)', '.NET companion', 'Secret scan', 'Dependency audit', 'CodeQL']
 ACTIONS_APP_ID = 15368

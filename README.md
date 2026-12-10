@@ -39,6 +39,7 @@ av denne appen. Kommandoene nedenfor gjelder den opprinnelige Node-versjonen.
 Krever Node.js **22.19.0 eller nyere** og npm. Bruk en oppdatert LTS-versjon.
 
 ```bash
+git clone https://github.com/helsenorge/informasjons-oppgave-testklient.git
 cd informasjons-oppgave-testklient
 npm ci --ignore-scripts
 cp .env.example .env

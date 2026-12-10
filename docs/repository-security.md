@@ -4,7 +4,7 @@ Arbeidsflyter og Dependabot-konfigurasjon følger kildekoden. GitHub-innstilling
 aktiveres separat. At et oppsettskript finnes, betyr ikke at innstillingene er aktive.
 
 `scripts/configure-github-security.py` er avgrenset til
-`helgaarm/informasjons-oppgave-testklient`. Det krever et allerede offentlig repo
+`helsenorge/informasjons-oppgave-testklient`. Det krever et allerede offentlig repo
 og endrer aldri synlighet. Det setter:
 
 - PR-er før endringer på `main`, oppdaterte og beståtte tester, hemmelighetsskanning,
@@ -22,10 +22,9 @@ og endrer aldri synlighet. Det setter:
 - Dependabot-varsler og sikkerhetsrettelser, secret scanning, push protection og
   privat sårbarhetsrapportering.
 
-Repoet har én kjent vedlikeholder. PR-er kreves, men antall eksterne godkjenninger
-er satt til 0 for å unngå at eieren må godkjenne egne PR-er. Når en ekstra
-vedlikeholder er på plass, sett antallet til minst 1 og vurder krav om CODEOWNER-review.
-CODEOWNERS ber vedlikeholderen om review. Scriptet oppretter bare grenbeskyttelse
+Ved opprettelse av grenbeskyttelse krever skriptet en PR og setter antallet
+obligatoriske godkjenninger til 0. CODEOWNERS angir hvem som får forespørsel
+om review. Skriptet oppretter bare grenbeskyttelse
 når alle seks obligatoriske kontroller allerede har bestått på siste `main`:
 `Tests (Node 22)`, `Tests (Node 24)`, `.NET companion`, `Secret scan`,
 `Dependency audit` og `CodeQL`.
@@ -56,7 +55,7 @@ og kan endres når miljøet oppdateres. [Playwright støtter Chrome-kanalen](htt
 ## Aktiver innstillingene
 
 Krever Python 3, GitHub CLI og en GitHub-innlogging med rettigheter til å administrere
-repoet. Se [repoets innstillinger](https://github.com/helgaarm/informasjons-oppgave-testklient/settings).
+repoet. Se [repoets innstillinger](https://github.com/helsenorge/informasjons-oppgave-testklient/settings).
 En integrasjon kan ha skrivetilgang til kode uten å ha tilgang til disse innstillingene.
 
 ```bash
@@ -94,8 +93,8 @@ Standardreglene suppleres med `.gitleaks.toml` for UUID-formede NHN TTT-nøkler.
 En syntetisk positiv test bekrefter regelen før historikken skannes. Ikke legg
 reelle nøkler i testfixtures eller rapporter. GitHub push protection og Gitleaks
 dekker ulike mønstre; appens egen TTT-regel kjøres i CI etter push.
-GitHubs tillegg for generiske hemmelighetsmønstre er ikke tilgjengelig for dette
-personlige repoet; [GitHub krever organisasjon og Secret Protection](https://docs.github.com/en/code-security/how-tos/secure-your-secrets/detect-secret-leaks/enabling-secret-scanning-for-generic-patterns).
+Se [GitHubs veiledning for generiske hemmelighetsmønstre](https://docs.github.com/en/code-security/how-tos/secure-your-secrets/detect-secret-leaks/enabling-secret-scanning-for-generic-patterns)
+for krav og oppsett i organisasjonen.
 Gitleaks skanner også generiske hemmeligheter med standardreglene sine.
 Kontrollene reduserer risiko, men er ikke en garanti for at koden er sårbarhetsfri.
 

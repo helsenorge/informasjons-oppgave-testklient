@@ -330,6 +330,6 @@ For andre Helsenorge-API-er brukes samme sikkerhetsmønster bare der API-kontrak
 [11]: https://utviklerportal.nhn.no/informasjonstjenester/helseid/protokoller-og-sikkerhetsprofil/sikkerhetsprofil/docs/vedlegg/validering_av_dpop-bevis_no_nbmd/
 [12]: https://utviklerportal.nhn.no/informasjonstjenester/helseid/bruksmoenstre-og-eksempelkode/bruk-av-helseid/docs/teknisk-referanse/endepunkt/token-endepunktet_no_nbmd
 [13]: https://github.com/NorskHelsenett/HelseID.Library/tree/2ba3560fd5c157bf84ccefec3e960e06af7bd8e1
-[14]: https://github.com/helgaarm/informasjons-oppgave-testklient
+[14]: https://github.com/helsenorge/informasjons-oppgave-testklient
 [15]: https://utviklerportal.nhn.no/informasjonstjenester/helseid/helseid-selvbetjening/test-token-tjenesten/docs/test-token-tjenesten_enmd
 [16]: https://selvbetjening.nhn.no/docs

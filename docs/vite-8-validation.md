@@ -76,8 +76,8 @@ PR-en er ikke flettet som del av denne undersøkelsen.
 
 ## Kilder
 
-- [PR #9](https://github.com/helgaarm/informasjons-oppgave-testklient/pull/9)
-- [Opprinnelig CI-kjøring](https://github.com/helgaarm/informasjons-oppgave-testklient/actions/runs/40280765097)
+- [PR #9 i det opprinnelige repoet](https://github.com/helgaarm/informasjons-oppgave-testklient/pull/9)
+- [CI-kjøringen i det opprinnelige repoet](https://github.com/helgaarm/informasjons-oppgave-testklient/actions/runs/40280765097)
 - [Vite 7.3.7: config.ts](https://github.com/vitejs/vite/blob/v7.3.7/packages/vite/src/node/config.ts)
 - [Vite 8.3.5: config.ts](https://github.com/vitejs/vite/blob/v8.3.5/packages/vite/src/node/config.ts)
 - [Vite 8.3.5: optimizer](https://github.com/vitejs/vite/blob/v8.3.5/packages/vite/src/node/optimizer/index.ts)
