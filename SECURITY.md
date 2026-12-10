@@ -11,9 +11,10 @@ med ved publisering av API-prosjektet.
 
 ## Rapporter en sårbarhet
 
-Bruk [privat sårbarhetsrapportering på GitHub](https://github.com/helgaarm/informasjons-oppgave-testklient/security/advisories/new).
-Hvis funksjonen ikke er aktivert, be vedlikeholderen aktivere den. En offentlig
-forespørsel om dette skal ikke inneholde sårbarhetsdetaljer, nøkler eller data.
+Bruk [privat sårbarhetsrapportering på GitHub](https://github.com/helsenorge/informasjons-oppgave-testklient/security/advisories/new).
+Hvis rapporteringsskjemaet er stengt, be om en privat kontaktkanal hos
+vedlikeholderen. En offentlig forespørsel om kontakt skal kun inneholde spørsmålet
+om hvor rapporten kan sendes.
 
 Beskriv berørt commit, konsekvens og en reproduksjon med syntetiske testdata.
 Ikke legg tilgangstoken, private nøkler, fødselsnumre eller helseopplysninger i
