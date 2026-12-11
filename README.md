@@ -21,7 +21,7 @@ begrensninger for alle seks oppgavetyper, kontrollert mot HN-Oppgave-koden.
 ## Lisens
 
 Prosjektet er lisensiert under [MIT-lisensen](LICENSE).
-Copyright (c) 2026 Armann Helgason.
+Copyright (c) 2026 Norsk Helsenett SF
 
 ## Sikkerhet
 
